@@ -1,8 +1,8 @@
-프로그래밍 과제2 제출을 위한 코드 모음입니다.
 # 텍스트 파일 키워드 검색기
 
-## 1. 실행 환경 및 설치 방법
-- **Python 버전:** Python 3.10 이상(Google Colab 기본 환경 및 로컬 터미널 환경 기준)
-- **설치 방법:** ZIP을 푼 프로젝트 폴더(예: `예시텍스트폴더/`, `.py` 파일들과 같은 디렉터리)로 이동한 뒤 아래 명령으로 외부 패키지를 설치합니다.
+## 1. Python 버전 및 외부 패키지 안내
+- **Python 버전:** Python 3.10 이상
+- **외부 패키지:** 웹 실행(`search_web.py`)에 `gradio`를 사용합니다. `csv`, `datetime`, `pathlib`, `typing`은 Python 표준 라이브러리이므로 별도 설치가 필요하지 않습니다.
+- **설치 명령:**
   ```bash
   pip install -r requirements.txt
